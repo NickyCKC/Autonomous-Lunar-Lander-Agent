@@ -1,0 +1,25 @@
+Tester:     weka.experiment.PairedCorrectedTTester -G 4,5,6 -D 1 -R 2 -S 0.05 -result-matrix "weka.experiment.ResultMatrixPlainText -mean-prec 2 -stddev-prec 2 -col-name-width 0 -row-name-width 25 -mean-width 0 -stddev-width 0 -sig-width 0 -count-width 5 -print-col-names -print-row-names -enum-col-names"
+Analysing:  Percent_correct
+Datasets:   4
+Resultsets: 4
+Confidence: 0.05 (two tailed)
+Sorted by:  -
+Date:       16/03/2026, 22:37
+
+
+Dataset                   (1) trees.J4 | (2) trees (3) lazy. (4) funct
+----------------------------------------------------------------------
+lunarlander_training_keyb(100)   86.71 |   92.32 v   91.92 v   74.84 *
+lunarlander_training_keyb(100)   87.02 |   92.22 v   91.51 v   75.25 *
+lunarlander_training_agen(100)   99.63 |   99.90 v   91.30 *   91.31 *
+lunarlander_training_agen(100)   99.61 |   99.87 v   90.72 *   92.62 *
+----------------------------------------------------------------------
+                               (v/ /*) |   (4/0/0)   (2/0/2)   (0/0/4)
+
+
+Key:
+(1) trees.J48 '-C 0.25 -M 2' -217733168393644444
+(2) trees.RandomForest '-P 100 -I 100 -num-slots 1 -K 0 -M 1.0 -V 0.001 -S 1' 1116839470751428698
+(3) lazy.IBk '-K 1 -W 0 -A \"weka.core.neighboursearch.LinearNNSearch -A \\\"weka.core.EuclideanDistance -R first-last\\\"\"' -3080186098777067172
+(4) functions.MultilayerPerceptron '-L 0.3 -M 0.2 -N 500 -V 0 -S 0 -E 20 -H a' -5990607817048210779
+
